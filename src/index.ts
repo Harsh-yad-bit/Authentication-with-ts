@@ -1,9 +1,10 @@
 import {createServer} from "node:http"
 import dotenv from "dotenv"
+import createApp from "./app/index.js"
 dotenv.config()
 const main =()=>{
  try{
-   const server =createServer()
+   const server =createServer(createApp())
   const PORT=process.env.PORT
   server.listen(PORT,()=>{
 

@@ -4,6 +4,7 @@ CREATE TABLE "users" (
 	"last_name" varchar(45),
 	"email" varchar(322) NOT NULL UNIQUE,
 	"password" varchar(66),
+	"salt" varchar(35),
 	"created_at" timestamp DEFAULT now(),
 	"update_at" timestamp
 );

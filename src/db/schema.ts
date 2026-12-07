@@ -6,6 +6,8 @@ export const userTable=pgTable("users",{
   lastName:varchar("last_name",{length:45}),
   email:varchar("email",{length:322}).notNull().unique(),
   password:varchar("password",{length:66}),
+  salt:varchar("salt"),
+  refreshToken:varchar("refresh_token"),
   createdAt:timestamp("created_at").defaultNow(),
   updatedAt:timestamp("update_at").$onUpdate(()=>new Date())
 

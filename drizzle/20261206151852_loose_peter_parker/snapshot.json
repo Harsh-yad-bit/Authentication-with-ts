@@ -2,7 +2,7 @@
   "type": "base",
   "version": "10",
   "dialect": "postgres",
-  "id": "05360f4c-3102-41f4-b249-c44c13bc159d",
+  "id": "2811a9cb-d52a-4778-a2e7-db4463f253ce",
   "prevIds": [
     "00000000-0000-0000-0000-000000000000"
   ],
@@ -92,6 +92,19 @@
       "table": "users",
       "name": "password",
       "type": "varchar(66)",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "entityType": "columns"
+    },
+    {
+      "schema": "public",
+      "table": "users",
+      "name": "salt",
+      "type": "varchar(35)",
       "typeSchema": null,
       "notNull": false,
       "dimensions": 0,

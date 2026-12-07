@@ -1,0 +1,1 @@
+ALTER TABLE "users" ALTER COLUMN "salt" SET DATA TYPE varchar USING "salt"::varchar;

@@ -1,0 +1,39 @@
+{
+  "type": "diff",
+  "version": "10",
+  "dialect": "postgres",
+  "id": "c5b79038-a101-4b8a-b7dc-ba66aac1d4f1",
+  "prevIds": [
+    "8faf30e7-6801-40ff-aaff-ddaaab592c50"
+  ],
+  "footprints": [
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "users",
+        "salt"
+      ],
+      "writes": [
+        "s|colprop|public.users.salt.type",
+        "s|colprop|public.users.salt.default"
+      ],
+      "reads": [
+        "n|tbl|public.users",
+        "n|sch|public",
+        "n|col|public.users.salt"
+      ],
+      "sqlHash": "b0860e1ab02d2d7a"
+    }
+  ],
+  "deltas": [
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"users\",\"salt\"]",
+      "set": {
+        "type": "varchar"
+      }
+    }
+  ]
+}
